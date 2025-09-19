@@ -1,0 +1,7 @@
+echo "# Novice2" >> README.md 
+git init 
+git add README.md 
+git commit -m "첫번째 커밋" 
+git Branch -M master
+git Remote add Origin https://github.com/rsc2029me2-code/Novice2.git
+ git push -u Origin master
